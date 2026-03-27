@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>J.P Mechanics</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: white;
+      scroll-behavior: smooth;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.9);
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav button {
+      margin: 5px;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+      border-radius: 20px;
+      font-weight: bold;
+      background: #ff3c00;
+      color: white;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                  url('portada.jpg') no-repeat center/cover;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .servicios {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: #1b1b1b;
+      padding: 20px;
+      border-radius: 15px;
+      width: 260px;
+    }
+
+    a {
+      color: #ff3c00;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      background: black;
+      padding: 20px;
+      text-align: center;
+      color: gray;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <button onclick="setLanguage('es')">Español</button>
+  <button onclick="setLanguage('fr')">Français</button>
+  <button onclick="setLanguage('en')">English</button>
+</nav>
+
+<header>
+  <h1>J.P Mechanics</h1>
+  <p id="subtitle">Full Service Repair</p>
+</header>
+
+<section>
+  <h2 id="servicesTitle">Services</h2>
+
+  <div class="servicios">
+    <div class="card">
+      <h3 id="oil">Oil Change</h3>
+      <p id="oilDesc">Fast and reliable service</p>
+    </div>
+
+    <div class="card">
+      <h3 id="brakes">Brakes</h3>
+      <p id="brakesDesc">Safety first</p>
+    </div>
+
+    <div class="card">
+      <h3 id="diagnostic">Diagnostics</h3>
+      <p id="diagDesc">Advanced scanning</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 id="contactTitle">Contact</h2>
+
+  <p>
+    <a id="phone" href="tel:+12637668107">
+      Phone: +1 263-766-8107
+    </a>
+  </p>
+
+  <p>
+    <a id="email" href="mailto:jpmechanics7@gmail.com?subject=Service Inquiry">
+      Email: jpmechanics7@gmail.com
+    </a>
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 J.P Mechanics</p>
+</footer>
+
+<script>
+function setLanguage(lang) {
+
+  if (lang === 'es') {
+    document.getElementById("subtitle").innerText = "Servicio completo de reparación";
+    document.getElementById("servicesTitle").innerText = "Servicios";
+    document.getElementById("oil").innerText = "Cambio de aceite";
+    document.getElementById("oilDesc").innerText = "Rápido y confiable";
+    document.getElementById("brakes").innerText = "Frenos";
+    document.getElementById("brakesDesc").innerText = "Tu seguridad primero";
+    document.getElementById("diagnostic").innerText = "Diagnóstico";
+    document.getElementById("diagDesc").innerText = "Escaneo avanzado";
+    document.getElementById("contactTitle").innerText = "Contacto";
+    document.getElementById("phone").innerText = "Teléfono: +1 263-766-8107";
+    document.getElementById("email").innerText = "Email: jpmechanics7@gmail.com";
+
+  } else if (lang === 'fr') {
+    document.getElementById("subtitle").innerText = "Service complet de réparation";
+    document.getElementById("servicesTitle").innerText = "Services";
+    document.getElementById("oil").innerText = "Vidange d'huile";
+    document.getElementById("oilDesc").innerText = "Service rapide et fiable";
+    document.getElementById("brakes").innerText = "Freins";
+    document.getElementById("brakesDesc").innerText = "La sécurité avant tout";
+    document.getElementById("diagnostic").innerText = "Diagnostic";
+    document.getElementById("diagDesc").innerText = "Analyse avancée";
+    document.getElementById("contactTitle").innerText = "Contact";
+    document.getElementById("phone").innerText = "Téléphone: +1 263-766-8107";
+    document.getElementById("email").innerText = "Email: jpmechanics7@gmail.com";
+
+  } else {
+    document.getElementById("subtitle").innerText = "Full Service Repair";
+    document.getElementById("servicesTitle").innerText = "Services";
+    document.getElementById("oil").innerText = "Oil Change";
+    document.getElementById("oilDesc").innerText = "Fast and reliable service";
+    document.getElementById("brakes").innerText = "Brakes";
+    document.getElementById("brakesDesc").innerText = "Safety first";
+    document.getElementById("diagnostic").innerText = "Diagnostics";
+    document.getElementById("diagDesc").innerText = "Advanced scanning";
+    document.getElementById("contactTitle").innerText = "Contact";
+    document.getElementById("phone").innerText = "Phone: +1 263-766-8107";
+    document.getElementById("email").innerText = "Email: jpmechanics7@gmail.com";
+  }
+}
+</script>
+
+</body>
+</html>
